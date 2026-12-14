@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>-Biometric-Based Vote Fraud Detection System<br>Using Fingerprint and Facial Recognition<br>- Open Source Contributions and GitHub Projects<br><br>👯 I’m looking to collaborate on<br>- MERN Stack Projects<br>- Open Source Development<br>- AI-Powered Applications<br>- Innovative Tech Solutions<br><br>🤝 <br>⚡ Fun fact<br>- I'm fascinated by AI and love exploring new technologies, turning ideas into practical applications through continuous learning and experimentation.
+👨‍💻 I'm a Computer Science Engineering student passionate about software development, AI, and emerging technologies.<br><br>
 
 
 ## 🌐 Socials:
